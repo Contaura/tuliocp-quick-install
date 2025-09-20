@@ -1,9 +1,9 @@
 <?php
 
-namespace Hestia\WebApp\Installers\Example;
+namespace TulioCP\WebApp\Installers\Example;
 
-use Hestia\System\Util;
-use \Hestia\WebApp\Installers\BaseSetup as BaseSetup;
+use TulioCP\System\Util;
+use \TulioCP\WebApp\Installers\BaseSetup as BaseSetup;
 
 class ExampleSetup extends BaseSetup {
 
@@ -68,8 +68,8 @@ class ExampleSetup extends BaseSetup {
             v-open-fs-file
             v-move-fs-file
             v-delete-fs-file
-            and so on. Please check /web/local/hesita/web/src/app/WebApp/Installers for more examples or use our documentation found on https://docs.hestiacp.com
-            v-run-cli-cmd  has an limited list of allowed commands see https://github.com/hestiacp/hestiacp/blob/main/bin/v-run-cli-cmd
+            and so on. Please check /usr/local/tulio/web/src/app/WebApp/Installers for more examples or use our documentation found on https://docs.tuliocp.com
+            v-run-cli-cmd  has an limited list of allowed commands see https://github.com/contaura/tuliocp/blob/main/bin/v-run-cli-cmd
             
             Run here the other commands 
             Software that is installable via CLI command the easist way is use a an command like
@@ -90,4 +90,4 @@ class ExampleSetup extends BaseSetup {
 
     }
 }
-// When done upload the folder to /usr/local/hestia/web/src/app/WebApp/Installers
+// When done upload the folder to /usr/local/tulio/web/src/app/WebApp/Installers
